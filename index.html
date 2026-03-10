@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Purchase Order Form</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+        form {
+            width: 50%;
+            margin: auto;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+        label {
+            display: inline-block;
+            width: 140px;
+            margin-top: 10px;
+        }
+        input {
+            margin-top: 10px;
+        }
+        input[type=submit] {
+            margin-top: 20px;
+            padding: 6px 15px;
+        }
+    </style>
+</head>
+<body>
+
+<h1 align="center">Purchase Order Form</h1>
+
+<form method="post" action="PurchaseOrderServlet">
+
+    <label>Customer Name:</label>
+    <input type="text" name="customer_name" required><br>
+
+    <label>Customer Email:</label>
+    <input type="email" name="customer_email" required><br>
+
+    <label>Product Name:</label>
+    <input type="text" name="product_name" required><br>
+
+    <label>Product Price:</label>
+    <input type="number" name="product_price" step="0.01" required><br>
+
+    <label>Quantity:</label>
+    <input type="number" name="quantity" min="1" required><br>
+
+    <input type="submit" value="Submit Order">
+
+</form>
+
+</body>
+</html>
